@@ -30,7 +30,7 @@ A bold, high-performance landing page for a modern gym in Austin, TX. Built with
 ## Run Locally
 
 ```bash
-git clone https://github.com/kevinguifarro/apex-fitness-landing.git
+git clone https://github.com/KDG0/apex-fitness-landing.git
 cd apex-fitness-landing
 npm install
 npm run dev
